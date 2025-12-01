@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <title>Project Hub</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- 로그인 구역 -->
+  <section id="login-section">
+    <h2>Google 로그인</h2>
+    <button id="google-login-btn">Google 계정으로 로그인</button>
+  </section>
+
+  <!-- 로그인 후 앱 영역 -->
+  <section id="app-section" style="display:none;">
+    <div class="top-bar">
+      <div id="welcome-text"></div>
+      <button id="logout-btn">로그아웃</button>
+    </div>
+
+    <!-- 검색 + 필터 바 -->
+    <div id="filter-bar">
+      <input id="search-input" placeholder="검색(제목/태그/설명)" />
+
+      <select id="filter-category">
+        <option value="">카테고리 전체</option>
+      </select>
+
+      <select id="filter-status">
+        <option value="">상태 전체</option>
+        <option value="준비중">준비중</option>
+        <option value="진행중">진행중</option>
+        <option value="완료">완료</option>
+      </select>
+
+      <select id="filter-priority">
+        <option value="">우선순위 전체</option>
+        <option value="High">High</option>
+        <option value="Medium">Medium</option>
+        <option value="Low">Low</option>
+      </select>
+    </div>
+
+    <!-- 카드 리스트 -->
+    <div id="project-list"></div>
+  </section>
+
+  <!-- Firebase -->
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+
+  <!-- 메인 JS -->
+  <script src="main.js"></script>
+</body>
+</html>
